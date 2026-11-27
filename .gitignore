@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local tools, logs, and nested app repo
+gh.zip
+gh_2.53.0_macOS_arm64/
+build_log.txt
+joyfulHome-app/
+
+# local docs and unreferenced design/source assets
+docs/
+public/assets/*.af
+public/assets/*.af~lock~
+public/assets/OG Image.svg
+public/assets/Website/
