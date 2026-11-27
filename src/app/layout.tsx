@@ -97,7 +97,7 @@ const jsonLdData = [
       "priceCurrency": "UGX",
       "priceSpecification": {
         "@type": "PriceSpecification",
-        "minPrice": "50000",
+        "minPrice": "80000",
         "maxPrice": "500000",
         "priceCurrency": "UGX",
         "unitCode": "DAY"

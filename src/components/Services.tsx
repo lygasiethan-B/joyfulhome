@@ -10,7 +10,7 @@ export default function Services() {
   ];
 
   const rates = [
-    { service: 'HomeCare', range: '50,000 – 500,000' },
+    { service: 'HomeCare', range: '80,000 – 500,000' },
     { service: 'Corporate Care', range: '200,000 – 5,000,000' }
   ];
 
